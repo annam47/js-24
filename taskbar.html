@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>taskbar</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <style>
+      .cart {
+        background-color: #fedc00;
+        border-radius: 17px;
+        padding: 5px 12px;
+        border: none;
+      }
+      .login {
+        background-color: #fedc00;
+        border-radius: 17px;
+        padding: 5px 12px;
+        border: none;
+      }
+      .taskbar {
+        transform: translateX(-400px);
+      }
+      .show {
+        transform: translateX(0);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="row p-2">
+      <div class="col-lg-10 col-md-6 d-flex">
+        <button class="btn btn.info anam">
+          <img
+            width="35%"
+            src="https://cheezious.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fstack.54881ee4.png&w=128&q=75"
+            alt=""
+          />
+        </button>
+        <img
+          width="180px"
+          src=" https://cheezious.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2FmainLogo.c4a33b22.png&w=640&q=75   "
+          alt=""
+        />
+      </div>
+      <div class="col-lg-2 col-md-6 my-xl-0 my-3">
+        <div class="d-flex gap-2">
+          <button class="cart fs-6 px-3">
+            <div class="position-relative">
+              <div class="d-flex">
+                <i class="bi bi-cart-fill fs-5"></i> Cart
+                <div
+                  style="
+                    top: -10px;
+                    right: -18px;
+                    background-color: red;
+                    padding: 3px;
+                    border-radius: 50px;
+                  "
+                  class="position-absolute"
+                >
+                  0
+                </div>
+              </div>
+            </div>
+          </button>
+          <button class="login px-3 fs-6">
+            <div class="d-flex">
+              <i class="bi bi-person-fill fs-5"></i> Login
+            </div>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="container-fluid">
+      <img
+        style="
+          margin: 0%;
+          padding: 0%;
+          width: 100%;
+          z-index: -5;
+          position: absolute;
+        "
+        src="https://cheezious.com/_next/image?url=https%3A%2F%2Fs3-me-south-1.amazonaws.com%2Fcz-content-prod%2Fbanners%2Fwebsite%2F1749206339923-Web%20Banner%20-%201520x460.jpg&w=1920&q=75"
+        alt=""
+      />
+    </div>
+
+    <div
+      style="z-index: -1"
+      class="container taskbar bg-white min-vh-100 w-25 position-fixed top-0 px-5 shadow-lg"
+    >
+      <div style="margin-top: 70px; gap: 1" class="d-flex">
+        <div class="container w-25">
+          <i
+            style="
+              background-color: #fedc00;
+              display: flex;
+              justify-content: center;
+              align-items: center;
+            "
+            class="bi bi-person fs-1 px-4 py-1 rounded-circle"
+          ></i>
+        </div>
+        <div class="paragraph">
+          <p class="text-secondary fs-4 mb-0">Login to Explore</p>
+          <p class="my-0 mt-0 fw-bold fs-5">World of Flavours</p>
+        </div>
+      </div>
+      <button
+        style="margin-top: 20%; margin-left: 20%"
+        class="btn btn-outline-danger text-dark border border-2 border-dark fw-bold"
+      >
+        LOGIN
+      </button>
+      <hr />
+      <div class="d-flex gap-2">
+        <i class="bi bi-grid text-dark fs-4"></i>
+        <p class="mt-1 fw-semibold">Explore Menu</p>
+      </div>
+      <div class="d-flex gap-2">
+        <i class="bi bi-shop-window text-dark fs-4"></i>
+        <p class="mt-1 fw-semibold">Branch Locater</p>
+      </div>
+      <hr />
+      <p class="mt-1 fw-bold">Blog</p>
+      <p class="mt-1 fw-bold">Privacy Policy</p>
+
+      <div
+        class=""
+        style="
+          align-items: center;
+          justify-content: center;
+          gap: 3px;
+          justify-content: center;
+          align-items: center;
+          display: flex;
+          margin-top: 40%;
+          background-color: #fedc00;
+          height: 100px;
+          width: 100%;
+        "
+      >
+        <img
+          width="10%"
+          src="https://cheezious.com/_next/static/media/logo.ecae5615.svg"
+          alt=""
+        />
+        <p>CheeziousHotLine</p>
+        <img
+          width="10%"
+          src="https://cheezious.com/_next/static/media/phone.42538879.svg"
+          alt=""
+        />
+      </div>
+    </div>
+
+    <script>
+      let btn = document.querySelector(".anam");
+      let tbar = document.querySelector(".taskbar");
+      btn.addEventListener("click", () => {
+        tbar.classList.toggle("show");
+      });
+    </script>
+  </body>
+</html>

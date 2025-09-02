@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>model</title> <link rel="shortcut icon" href="https://assignmate.free.nf/laravel/public/logo.png" type="image/x-icon">
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <style>
+      .overlay {
+        transform: translateX(-1200px); 
+        transition: all 0.6s ease-in-out;
+        opacity: 0;
+      }
+
+      .underlay { 
+        transform: translateY(-1200px);
+        transition: all 0.6s ease-in-out;
+      }
+    </style>
+  </head>
+  <body>
+    <div
+      style="z-index: -1"
+      class="underlay position-fixed w-100 min-vh-100 top-0"
+    >
+      <div style="height: 100px; width: 100%" class="row mt-0 align-items-center">
+        <div class="col-lg-4 col-md-4 col-sm-12 col-12">
+          <div class="d-flex gap-3 align-items-center p-4">
+            <img
+              width="10%"
+              src="https://assignmate.free.nf/laravel/public/logo.png"
+              alt=""
+            />
+            <p class="fs-4 fw-bold">AssignMate</p>
+          </div>
+        </div>
+        <div class="col-lg-5 col-md-4 col-sm-4 col-6 text-center">
+          <p class="fw-bold fs-4 mt-5">DashBoard</p>
+        </div>
+        <div class="col-lg-3 col-md-4 col-sm-4 col-6 mt-3">
+          <div style="margin-left: 20%" class="d-flex gap-3 align-items-center">
+            <i class="bi bi-person-circle fs-3 text-dark"></i>
+            <p style="color: blueviolet" class="fw-bold fs-5">Amna Zulfiqar</p>
+          </div>
+        </div>
+      </div>
+      <hr style="color: black;" class="" /><div class="d-flex">
+      <div style="height: 800px" class="w-25 shadow-lg px-2">
+        <div
+          style="background-color: blueviolet; height: 60px"
+          class="w-100 rounded-pill  d-flex justify-content-center gap-3"
+        >
+          <img
+            class=""
+            src="https://assignmate.free.nf/images/icons/dashboard.png"
+            alt=""
+          />
+          <p class="mt-3 text-white">DashBoard</p>
+        </div>
+
+        <div
+          style="height: 60px"
+          class="w-100 rounded-pill mt-4 d-flex justify-content-center gap-3 border border-dark p-2"
+        >
+          <img
+            class=""
+            src="https://assignmate.free.nf/images/icons/courses.png "
+            alt=""
+          />
+          <p class="mt-4 text-dark">Courses</p>
+        </div>
+
+        <div
+          style="height: 60px"
+          class="w-100 rounded-pill mt-4 d-flex justify-content-center gap-3 border border-dark p-2"
+        >
+          <img
+            class=""
+            src="https://assignmate.free.nf/images/icons/assignments.png"
+            alt=""
+          />
+          <p class="mt-2 text-dark">Assigments</p>
+        </div>
+
+        <div
+          style="height: 60px"
+          class="w-100 rounded-pill mt-4 d-flex justify-content-center gap-3 border border-dark p-2"
+        >
+          <img
+            class=""
+            src="https://assignmate.free.nf/images/icons/attendance.png"
+            alt=""
+          />
+          <p class="mt-3 text-dark">Marks</p>
+        </div>
+
+        <div
+          style="height: 60px"
+          class="w-100 rounded-pill mt-4 d-flex justify-content-center gap-3 border border-dark p-2"
+        >
+          <img
+            class=""
+            src="https://assignmate.free.nf/images/icons/marks.png "
+            alt=""
+          />
+          <p class="mt-3 text-dark">Attendence</p>
+        </div>
+        <div
+          style="height: 60px"
+          class="w-100 rounded-pill mt-4 d-flex justify-content-center gap-3 border border-dark p-2"
+        >
+          <img
+            style="height: 40px"
+            class="mt-2"
+            src="https://cdn-icons-png.flaticon.com/512/3596/3596149.png"
+            alt=""
+          />
+          <p class="mt-3 text-dark">LogOut</p>
+        </div>
+      </div>
+      <div style="overflow-x: hidden; margin-left: 1%;" class="w-50 rounded-3 shadow-lg">
+<div style="height: 150px;" class="w-100  row p-3 shadow-lg">
+  <div  class="col-lg-4 col-sm-4 col-4">
+<div class="d-flex">
+   <img style="height: 80px;"  src="https://assignmate.free.nf/laravel/public/logo.png"
+              alt=""
+            />
+            <p class="fs-4 fw-bold mt-4">AssignMate</p>
+</div></div>
+
+<div class="col-lg-1 col-sm-1 col-1  d-flex 
+  ">
+  <img style="height: 35px;" class="mt-5" src="https://cdn-icons-png.flaticon.com/256/16587/16587896.png" alt="">
+  <p class="mt-5">18</p>
+</div>
+<div class="col-lg-1 col-sm-1 col-1  d-flex  ">
+  <img style="height: 30px;" class="mt-5" src="https://cdn-icons-png.freepik.com/256/12249/12249705.png?semt=ais_incoming" alt="">
+  <p class="mt-5">18</p>
+</div>
+<div class="col-lg-1 col-sm-1 col-1  d-flex   ">
+  <img style="height: 30px;" class="mt-5" src="https://cdn-icons-png.flaticon.com/256/3756/3756723.png" alt="">
+  <p class="mt-5">0</p>
+</div>
+
+</div>
+<div class="d-flex">
+  
+<div style="margin-left: 50px; width: 35%; background-color: blanchedalmond;" class=" mt-5 p-3  justify rounded-3 shadow-lg ">
+  <div class="d-flex justify-content-between">
+  <img width="55px" src="https://cdn-icons-png.flaticon.com/256/7342/7342013.png" alt="">
+  <img width="59px" src="https://cdn-icons-png.flaticon.com/256/10741/10741279.png" alt="">
+</div>
+<p class="fs-5 mt-3 fw-bold">12</p>
+<p class="fs-5 mt-3 text-secondary fw-bold">Lessons</p>
+</div>
+
+<div style="margin-left: 50px; width: 35%; background-color:#FFE2E6;" class=" mt-5 p-3  justify rounded-3 shadow-lg ">
+  <div class="d-flex justify-content-between">
+  <img width="55px" src="https://www.petrianeditingservice.co.uk/images/paraphrase.png" alt="">
+  <img width="59px" src="https://images.freeimages.com/fic/images/icons/2660/finance/256/pie_graph.png" alt="">
+</div>
+<p class="fs-5 mt-3 fw-bold">14</p>
+<p class="fs-5 mt-3 text-secondary fw-bold">Assigments</p>
+</div>
+
+</div>
+      </div>
+      <div style="height: 150px; width: 23%;" class=" shadow-lg rounded-3 p-4"> <h4 class="fw-bold fs-3">Latest</h4>
+      <p class="text-secondary fs-6">No Upcoming Task Found</p></div>
+      </div>
+      
+      </div>
+    </div>
+        
+    <div style="height: 60vh; margin-top: 150px; " class="container overlay bg-white w-50 shadow-lg p-5">
+      <h2>Basic Information</h2>
+      <hr style="background-color:#7C007C; width: 280px; height: 7px;" class="rounded-pill">
+      <div class="d-flex mt-5 gap-5  justify-content-center
+      "><i style="width: 100px; height: 100px; font-size: 105px;" class="bi bi-person-circle d-flex justify-content-center align-items-center text-dark border border-3 border-info rounded-circle"></i>
+     <h4 class="mt-4">Amna Zulfiqar
+      <br><p class="fs-6 mt-1 mb-0 text-secondary">Batch No: 11</p><p class="fs-6 mt-0 p-0 text-secondary">Email : A.B.C</p>
+
+    </h4> </div>
+ <hr> 
+    
+    
+    </div>
+    </div>
+    <button style="margin-left: 500px; bottom:10%;" class="btn btn-info">Models</button> 
+
+    <script>
+      let btn = document.querySelector(".btn");
+      let overlay = document.querySelector(".overlay");
+      let underlay = document.querySelector(".underlay");
+      btn.addEventListener("click", () => {
+        underlay.style.transform = "translateY(0)";
+        setTimeout(() => {
+          overlay.style.transform = "translateX(0)";
+        }, 1000);
+        overlay.style.opacity = "1";
+      });
+    </script>
+  </body>
+</html>
